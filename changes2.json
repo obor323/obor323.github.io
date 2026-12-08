@@ -1,0 +1,37 @@
+{ 
+  "schemaVersion": 1, 
+  "updates": [ 
+    { 
+      "action": "delete", 
+      "marker": { 
+        "id": "-anwe1r1" 
+      } 
+    }, 
+    { 
+      "action": "insert", 
+      "marker": { 
+        "id": "-anwe1l1", 
+        "x": 195, 
+        "y": 504, 
+        "name": "Toaleta", 
+        "keywords": [ 
+          "-anwe1l1", 
+          "-anwe1l", 
+          "-anwe", 
+          "toaleta", 
+          "restroom", 
+          "toilet", 
+          "lavatory", 
+          "wc" 
+        ], 
+        "contacts": "", 
+        "comments": "Inchis intre 12:30 - 13:00 si 17:00 - 17:30 pentru igienizare" 
+      } 
+    } 
+  ] 
+} 
+
+
+
+
+
